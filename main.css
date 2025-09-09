@@ -1,0 +1,44 @@
+
+
+
+.pmdynaform-radio-items{
+    display: flex;
+}
+
+
+
+#lbl_user_property , #lbl_agency , #lbl_property_information{
+    background-color: #afcf7c;
+}
+
+
+#txt_full_name, #txt_national_code, #txt_agent_national_code, #txt_agent_full_name,
+#txt_postal_code, #drp_province,#txt_address,#drp_title
+{
+    margin-top: 12px;
+}
+
+
+p.pmdynaform-control-label {
+    margin: 10px;
+    font-size: 14px;
+}
+
+
+#lbl_agency , #lbl_property_information, #lbl_documents{
+    margin-top: 10px;
+}
+
+
+#lbl_documents {
+  color: aliceblue;
+  background-color: rgb(4, 92, 63);
+  display: flex;
+  justify-content: center;
+}
+
+
+
+
+
+
